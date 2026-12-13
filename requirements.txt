@@ -2,7 +2,7 @@ asgiref==3.2.3
 certifi==2026.10.19
 Django==5.2.20
 django-crispy-forms==1.8.1
-mistune==3.3.3
+mistune==3.3.4
 Pygments==2.20.0
 pytz==2019.3
 sqlparse==0.6.0
